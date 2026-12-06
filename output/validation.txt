@@ -1,0 +1,61 @@
+
+==============================================================================
+VALIDATION: reconstructed vs. manuscript
+==============================================================================
+quantity                          recon.       paper    |diff|
+baseline/HouseWork               -0.2180     -0.2180   0.00000
+baseline/EnergyLabor             -0.3420     -0.3420   0.00000
+baseline/NonFarm                  0.0780      0.0780   0.00000
+baseline/IncomeControl            0.0580      0.0580   0.00000
+baseline/DecisionIndex            0.0540      0.0540   0.00000
+Model1/HouseWork                 -0.2180     -0.2180   0.00000
+Model1/EnergyLabor               -0.3420     -0.3420   0.00000
+Model1/NonFarm                    0.0780      0.0780   0.00000
+Model1/IncomeControl              0.0580      0.0580   0.00000
+Model1/DecisionIndex              0.0540      0.0540   0.00000
+Model2/HouseWork                 -0.2250     -0.2250   0.00000
+Model2/EnergyLabor               -0.3510     -0.3510   0.00000
+Model2/NonFarm                    0.0820      0.0820   0.00000
+Model2/IncomeControl              0.0610      0.0610   0.00000
+Model2/DecisionIndex              0.0570      0.0570   0.00000
+Model3/HouseWork                 -0.2270     -0.2270   0.00000
+Model3/EnergyLabor               -0.3540     -0.3540   0.00000
+Model3/NonFarm                    0.0830      0.0830   0.00000
+Model3/IncomeControl              0.0610      0.0610   0.00000
+Model3/DecisionIndex              0.0580      0.0580   0.00000
+event/EnergyLabor/D-3            -0.0150     -0.0150   0.00000
+event/EnergyLabor/D-2            -0.0220     -0.0220   0.00000
+event/EnergyLabor/D0             -0.3120     -0.3120   0.00000
+event/EnergyLabor/D1             -0.3850     -0.3850   0.00000
+event/EnergyLabor/D2             -0.4120     -0.4120   0.00000
+event/NonFarm/D-3                 0.0040      0.0040   0.00000
+event/NonFarm/D-2                 0.0060      0.0060   0.00000
+event/NonFarm/D0                  0.0650      0.0650   0.00000
+event/NonFarm/D1                  0.0820      0.0820   0.00000
+event/NonFarm/D2                  0.0910      0.0910   0.00000
+event/DecisionIndex/D-3           0.0080      0.0080   0.00000
+event/DecisionIndex/D-2           0.0050      0.0050   0.00000
+event/DecisionIndex/D0            0.0480      0.0480   0.00000
+event/DecisionIndex/D1            0.0580      0.0580   0.00000
+event/DecisionIndex/D2            0.0650      0.0650   0.00000
+robust/PSM                        0.0510      0.0510   0.00000
+robust/ExclMigrant                0.0560      0.0560   0.00000
+robust/SunAbraham                 0.0490      0.0490   0.00000
+hetero/LowIncome                  0.0790      0.0790   0.00000
+hetero/HighIncome                 0.0280      0.0280   0.00000
+hetero/LowEdu                     0.0290      0.0290   0.00000
+hetero/HighEdu                    0.0740      0.0740   0.00000
+hetero/Mountain                   0.0810      0.0810   0.00000
+hetero/Plain                      0.0340      0.0340   0.00000
+serial/direct                     0.0360      0.0360   0.00000
+serial/indirect                   0.0180      0.0180   0.00000
+pathway/step1                     0.0780      0.0780   0.00000
+threshold/b1                      0.0310      0.0310   0.00000
+threshold/b2                      0.0720      0.0720   0.00000
+timeuse/EnergyLabor              -0.3420     -0.3420   0.00000
+timeuse/AgriLabor                 0.1250      0.1250   0.00000
+timeuse/CareLabor                 0.0950      0.0950   0.00000
+timeuse/LeisureTime               0.0120      0.0120   0.00000
+
+max |diff| across 53 checks: 0.00000
+==============================================================================
